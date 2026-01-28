@@ -1,0 +1,25 @@
+mongosh
+
+test> show dbs
+
+test> use college
+
+college> show collections
+
+college> db.student.insertOne({name:"adam", age:19})
+
+college> show collections
+
+college> db.student.find()
+
+college> db.student.find()
+
+college> db.student.insertMany([ {name:"Hello",marks:78, city:"delhi"}, {name:"sdf",marks:56, city:"fghfgh"} ])
+
+college> db.student.find
+
+college> db.student.find()
+college> db.student.findOne()
+
+ex: 
+college> db.student.find( {city: "Delhi" ,  marks:75})
